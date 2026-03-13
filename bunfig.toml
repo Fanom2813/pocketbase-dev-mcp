@@ -1,0 +1,18 @@
+[install]
+# Use exact versions for reproducibility
+exact = true
+
+[run]
+# Allow reading environment variables
+bun = true
+
+[build]
+# Target Bun runtime for native API support
+target = "bun"
+format = "esm"
+splitting = false
+sourcemap = "external"
+
+[test]
+# Test settings
+coverage = true

@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output (generated, use GitHub releases instead)
+dist/
+
+# PocketBase binary (users download separately)
+pocketbase
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# PocketBase data directories (in case they're created in project root)
+pb_data/
+*.db
+*.db-shm
+*.db-wal
+
+# PID files
+.pocketbase.pid
